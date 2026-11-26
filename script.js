@@ -77,6 +77,16 @@ const projets = [
     lien: "https://alexandremajchrzak365.github.io/bittensor/",
     image: "img/projet-bittensor.svg",
   },
+    {
+    titre: { fr: "Go pour joueurs d'échecs", en: "Go for chess players" },
+    auteur: "Alexandre Majchrzak",
+    sujet: {
+      fr: "Le jeu de go expliqué en 10 minutes à des joueurs d'échecs qui n'y ont jamais joué",
+      en: "The game of go explained in 10 minutes to chess players who have never played it",
+    },
+    lien: "https://alexandremajchrzak365.github.io/go-echecs/",
+    image: "img/projet-go.svg",
+  },
 ];
 
 const listeProjets = document.querySelector("#projets");
