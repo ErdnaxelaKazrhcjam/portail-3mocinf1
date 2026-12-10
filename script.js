@@ -93,13 +93,13 @@ const projets = [
   { titre: { fr: "Le site de Zoé", en: "Zoé's website" }, auteur: "Zoé", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://zoe-jimenez.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site de Camille", en: "Camille's website" }, auteur: "Camille", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://camiikr.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site d'Oscar", en: "Oscar's website" }, auteur: "Oscar", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Osc4r08.github.io/projet-web/", image: "img/projet-vide.svg" },
-  { titre: { fr: "Le site de Leonardo", en: "Leonardo's website" }, auteur: "Leonardo", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Dek-realm.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "Le site de Leonardo", en: "Leonardo's website" }, auteur: "Leonardo", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://dekunolo.github.io/Ragebait/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site de Mervyn", en: "Mervyn's website" }, auteur: "Mervyn", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://MervynFrancioli.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site de Hasna", en: "Hasna's website" }, auteur: "Hasna", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://HasnaOC.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site d'Elouan", en: "Elouan's website" }, auteur: "Elouan", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Elou4n.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site de Nives", en: "Nives's website" }, auteur: "Nives", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Nives09.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site de Lydwen", en: "Lydwen's website" }, auteur: "Lydwen", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Lydwen08.github.io/projet-web/", image: "img/projet-vide.svg" },
-  // { titre: { fr: "Le site d'Arthur", en: "Arthur's website" }, auteur: "Arthur", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "Le site d'Arthur", en: "Arthur's website" }, auteur: "Arthur", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://arthur147258.github.io/projet-web/", image: "img/projet-vide.svg" },
   // { titre: { fr: "Le site d'Elouan", en: "Elouan's website" }, auteur: "Elouan", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" },
 ];
 
