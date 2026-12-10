@@ -100,7 +100,7 @@ const projets = [
   { titre: { fr: "Le site de Nives", en: "Nives's website" }, auteur: "Nives", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Nives09.github.io/projet-web/", image: "img/projet-vide.svg" },
   { titre: { fr: "Le site de Lydwen", en: "Lydwen's website" }, auteur: "Lydwen", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://Lydwen08.github.io/projet-web/", image: "img/projet-vide.svg" },
   /* { titre: { fr: "Le site d'Arthur", en: "Arthur's website" }, auteur: "Arthur", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
-  /* { titre: { fr: "", en: "" }, auteur: "Elouan", sujet: { fr: "", en: "" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
+  /* { titre: { fr: "Le site d'Elouan", en: "Elouan's website" }, auteur: "Elouan", sujet: { fr: "Sujet à venir", en: "Topic coming soon" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
 ];
 
 const listeProjets = document.querySelector("#projets");
