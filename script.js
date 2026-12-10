@@ -87,6 +87,21 @@ const projets = [
     lien: "https://alexandremajchrzak365.github.io/go-echecs/",
     image: "img/projet-go.svg",
   },
+  { titre: { fr: "", en: "" }, auteur: "Laurine", sujet: { fr: "", en: "" }, lien: "https://laurineee05.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Vukasin", sujet: { fr: "", en: "" }, lien: "https://Vuka-oc.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Maxime", sujet: { fr: "", en: "" }, lien: "https://maxime271.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Zoé", sujet: { fr: "", en: "" }, lien: "https://zoe-jimenez.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Camille", sujet: { fr: "", en: "" }, lien: "https://camiikr.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Oscar", sujet: { fr: "", en: "" }, lien: "https://Osc4r08.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Leonardo", sujet: { fr: "", en: "" }, lien: "https://Dek-realm.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Mervyn", sujet: { fr: "", en: "" }, lien: "https://MervynFrancioli.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Hasna", sujet: { fr: "", en: "" }, lien: "https://HasnaOC.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Elouan", sujet: { fr: "", en: "" }, lien: "https://Elou4n.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Nives", sujet: { fr: "", en: "" }, lien: "https://Nives09.github.io/projet-web/", image: "img/projet-vide.svg" },
+  { titre: { fr: "", en: "" }, auteur: "Lydwen", sujet: { fr: "", en: "" }, lien: "https://Lydwen08.github.io/projet-web/", image: "img/projet-vide.svg" },
+  /* { titre: { fr: "", en: "" }, auteur: "Arthur", sujet: { fr: "", en: "" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
+  /* { titre: { fr: "", en: "" }, auteur: "Elouan", sujet: { fr: "", en: "" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
+];
 ];
 
 const listeProjets = document.querySelector("#projets");
