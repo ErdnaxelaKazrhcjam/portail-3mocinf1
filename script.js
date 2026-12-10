@@ -102,7 +102,6 @@ const projets = [
   /* { titre: { fr: "", en: "" }, auteur: "Arthur", sujet: { fr: "", en: "" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
   /* { titre: { fr: "", en: "" }, auteur: "Elouan", sujet: { fr: "", en: "" }, lien: "https://pseudo.github.io/projet-web/", image: "img/projet-vide.svg" }, */
 ];
-];
 
 const listeProjets = document.querySelector("#projets");
 const filtre = document.querySelector("#filtre");
