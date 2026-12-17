@@ -67,26 +67,7 @@ boutonMenu.addEventListener("click", function () {
 // ---------------------------------------------------------------- 4. Liste des projets (accueil)
 // Pour ajouter un projet : copier un bloc { … } et remplir les champs.
 const projets = [
-  {
-    titre: { fr: "Bittensor sans jargon", en: "Bittensor, jargon-free" },
-    auteur: "Alexandre Majchrzak",
-    sujet: {
-      fr: "Bittensor et son jeton TAO expliqués à qui ne connaît rien à la blockchain",
-      en: "Bittensor and its TAO token explained to people who know nothing about blockchain",
-    },
-    lien: "https://alexandremajchrzak365.github.io/bittensor/",
-    image: "img/projet-bittensor.svg",
-  },
-    {
-    titre: { fr: "Go pour joueurs d'échecs", en: "Go for chess players" },
-    auteur: "Alexandre Majchrzak",
-    sujet: {
-      fr: "Le jeu de go expliqué en 10 minutes à des joueurs d'échecs qui n'y ont jamais joué",
-      en: "The game of go explained in 10 minutes to chess players who have never played it",
-    },
-    lien: "https://alexandremajchrzak365.github.io/go-echecs/",
-    image: "img/projet-go.svg",
-  },
+  
   { titre: { fr: "Football féminin dans le canton de Vaud", en: "Women's football in the canton of Vaud" }, auteur: "Laurine", sujet: { fr: "Trouver le club de football féminin qui correspond à ses critères", en: "Find the women's football club that matches your criteria" }, lien: "https://laurineee05.github.io/projet-web/", image: "img/projet-laurine.webp" },
   { titre: { fr: "Elden Ring pour débutants", en: "Elden Ring for beginners" }, auteur: "Vukasin", sujet: { fr: "L'équipement, les zones et les améliorations d'Elden Ring pour bien débuter", en: "Elden Ring's equipment, zones and upgrades for a good start" }, lien: "https://Vuka-oc.github.io/projet-web/", image: "img/projet-vukasin.webp" },
   { titre: { fr: "Sausage", en: "Sausage" }, auteur: "Maxime", sujet: { fr: "Un jeu de serpent avec cinq modes de jeu", en: "A snake game with five game modes" }, lien: "https://maxime271.github.io/projet-web/", image: "img/projet-maxime.webp" },
